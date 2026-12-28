@@ -1,0 +1,12 @@
+# raw city files: download them from NYC Open Data (see README)
+Data/export*.csv
+
+# files that notebooks 02 to 04 create again
+Data/model_table.csv
+Data/baseline_predictions.csv
+Data/xgboost_predictions.csv
+
+__pycache__/
+.ipynb_checkpoints/
+.pytest_cache/
+.streamlit/secrets.toml

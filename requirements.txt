@@ -1,0 +1,10 @@
+# Tested with Python 3.12, pandas 3.0.5, scikit-learn 1.10.0 and xgboost 3.5.0
+pandas
+numpy
+scikit-learn
+xgboost
+matplotlib
+altair
+streamlit
+jupyter
+pytest
