@@ -96,8 +96,6 @@ Run the tests with `pytest`.
 
 ## How it was built
 
-I built this project with an AI assistant (Claude), which wrote the code, the tests and the first version of the notes. I ran every notebook on my own computer and compared the results with a second run on another system. That comparison found a real error: pandas 3 accepts the year 3026 as a valid date, and pandas 2 does not.
-
 This is an independent student project. It is not connected to the City of New York.
 
 Hamid R. Amin
